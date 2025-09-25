@@ -1,0 +1,13 @@
+<div class="game-grid">
+  <div *ngIf="game && player">
+    <app-table></app-table>
+  </div>
+
+  <div *ngIf="game" class="player-bar">
+    <app-player-sidebar></app-player-sidebar>
+  </div>
+
+  <div *ngIf="game && player" class="card-panel">
+    <app-in-hand-card-panel></app-in-hand-card-panel>
+  </div>
+</div>
